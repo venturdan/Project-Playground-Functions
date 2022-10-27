@@ -1,16 +1,20 @@
 // Desafio 1
-function compareTrue() {
+function compareTrue(a, b) {
   // comecando projeto
+  return a && b;
 }
 
 // Desafio 2
 function calcArea() {
   // seu código aqui
+return (base * height) / 2;
 }
 
 // Desafio 3
-function splitSentence() {
+function splitSentence(name) {
   // seu código aqui
+  let arr = name.split(' ');
+  return arr;
 }
 
 // Desafio 4
