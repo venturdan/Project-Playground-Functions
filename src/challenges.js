@@ -5,7 +5,7 @@ function compareTrue(a, b) {
 }
 
 // Desafio 2
-function calcArea() {
+function calcArea(base, height) {
   // seu código aqui
 return (base * height) / 2;
 }
@@ -18,8 +18,9 @@ function splitSentence(name) {
 }
 
 // Desafio 4
-function concatName() {
+function concatName(nomes) {
   // seu código aqui
+  return `${nomes[nomes.length - 1]}, ${nomes[0]}`;
 }
 
 // Desafio 5
