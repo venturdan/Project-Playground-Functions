@@ -7,13 +7,13 @@ function compareTrue(a, b) {
 // Desafio 2
 function calcArea(base, height) {
   // seu código aqui
-return (base * height) / 2;
+  return (base * height) / 2;
 }
 
 // Desafio 3
 function splitSentence(name) {
   // seu código aqui
-  let arr = name.split(' ');
+  const arr = name.split(' ');
   return arr;
 }
 
@@ -32,13 +32,13 @@ function footballPoints(wins, ties) {
 // Desafio 6
 function highestCount(arr) {
   // seu código aqui
-  var contador = 1
+  let contador = 1;
   console.log(
     arr.sort(function (a, b) {
       return b - a;
     }),
   );
-  for (let i = 1; arr[i -1] === arr[i]; i+=1){
+  for (let i = 1; arr[i - 1] === arr[i]; i += 1) {
     contador += 1;
   }
   return contador;
@@ -47,29 +47,29 @@ function highestCount(arr) {
 // Desafio 7
 function catAndMouse(mouse, cat1, cat2) {
   // seu código aqui
-  var cat1Pos = Math.abs(mouse - cat1);
-  var cat2Pos = Math.abs(mouse - cat2);
+  const cat1Pos = Math.abs(mouse - cat1);
+  const cat2Pos = Math.abs(mouse - cat2);
   if (cat1Pos < cat2Pos) {
-    return "cat1";
-  } else if (cat1Pos > cat2Pos) {
-    return "cat2";
+    return 'cat1';
+  } if (cat1Pos > cat2Pos) {
+    return 'cat2';
   }
-  return "os gatos trombam e o rato foge";
+  return 'os gatos trombam e o rato foge';
 }
 
 // Desafio 8
 function fizzBuzz(arr) {
   // seu código aqui
-  var arrResult = [];
-  for(let value of arr) {
+  const arrResult = [];
+  for (let value of arr) {
     if (value % 3 === 0 && value % 5 === 0) {
-      arrResult.push("fizzBuzz");
+      arrResult.push('fizzBuzz');
     } else if (value % 3 === 0) {
-      arrResult.push("fizz");
+      arrResult.push('fizz');
     } else if (value % 5 === 0) {
-      arrResult.push("buzz");
+      arrResult.push('buzz');
     } else {
-      arrResult.push("bug!");
+      arrResult.push('bug!');
     }
   }
   return arrResult;
