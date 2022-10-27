@@ -24,23 +24,55 @@ function concatName(nomes) {
 }
 
 // Desafio 5
-function footballPoints() {
+function footballPoints(wins, ties) {
   // seu código aqui
+  return (wins * 3) + (ties * 1);
 }
 
 // Desafio 6
-function highestCount() {
+function highestCount(arr) {
   // seu código aqui
+  var contador = 1
+  console.log(
+    arr.sort(function (a, b) {
+      return b - a;
+    }),
+  );
+  for (let i = 1; arr[i -1] === arr[i]; i+=1){
+    contador += 1;
+  }
+  return contador;
 }
 
 // Desafio 7
-function catAndMouse() {
+function catAndMouse(mouse, cat1, cat2) {
   // seu código aqui
+  var cat1Pos = Math.abs(mouse - cat1);
+  var cat2Pos = Math.abs(mouse - cat2);
+  if (cat1Pos < cat2Pos) {
+    return "cat1";
+  } else if (cat1Pos > cat2Pos) {
+    return "cat2";
+  }
+  return "os gatos trombam e o rato foge";
 }
 
 // Desafio 8
-function fizzBuzz() {
+function fizzBuzz(arr) {
   // seu código aqui
+  var arrResult = [];
+  for(let value of arr) {
+    if (value % 3 === 0 && value % 5 === 0) {
+      arrResult.push("fizzBuzz");
+    } else if (value % 3 === 0) {
+      arrResult.push("fizz");
+    } else if (value % 5 === 0) {
+      arrResult.push("buzz");
+    } else {
+      arrResult.push("bug!");
+    }
+  }
+  return arrResult;
 }
 
 // Desafio 9
