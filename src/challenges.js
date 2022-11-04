@@ -76,16 +76,40 @@ function fizzBuzz(arr) {
 }
 
 // Desafio 9
-function encode() {
+function encode(arg) {
   // seu código aqui
+  let code = ['a', 'e', 'i', 'o', 'u'];
+  for (let i = 1; i <= code.length; i += 1) {
+    arg = arg.replace(RegExp(code[i -1], 'g'), i);
+  }
+  return arg;
 }
-function decode() {
+function decode(arg) {
   // seu código aqui
+  let code = ['a', 'e', 'i', 'o', 'u'];
+  for (let i = 1; i <= code.length; i += 1) {
+    arg = arg.replace(RegExp(i.toString(), 'g'), code [i - 1]);
+  }
+  return arg;
 }
 
 // Desafio 10
-function techList() {
+function techList(argArray, name) {
   // seu código aqui
+  if (argArray.length === 0) {
+    return 'Vazio!';
+  }
+
+  let resultArray = [];
+  argArray.sort();
+  for (let argName of argArray) {
+    let resultObject = {
+      tech: argName,
+      name: `${name}`,
+    };
+    resultArray.push(resultObject);
+  }
+  return resultArray;
 }
 
 module.exports = {
